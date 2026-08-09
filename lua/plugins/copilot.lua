@@ -2,6 +2,10 @@ return {
   {
     "zbirenbaum/copilot.lua",
     event = "VeryLazy",
+    enabled = false,
+    -- enabled = function()
+    --   return not vim.g.copilot_disabled
+    -- end,
     config = function()
       require("copilot").setup({
         suggestion = {
